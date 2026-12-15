@@ -1,0 +1,101 @@
+{
+  "SCALE_Framework": {
+    "Subject": {
+      "description": "A beautiful traditional Margazhi morning celebration at the historic Mayuranathar Temple in Mayiladuthurai, Tamil Nadu, India.",
+      "people": [
+        "Tamil men and women dressed in traditional silk sarees and veshtis",
+        "Elderly devotees carrying brass lamps",
+        "Young women wearing colourful traditional pavadai and half-sarees",
+        "Children participating in the morning prayers",
+        "Temple priests wearing traditional dhotis",
+        "Musicians playing nadaswaram and thavil"
+      ],
+      "details": [
+        "Authentic Tamil traditional clothing and jewellery",
+        "Devotional expressions and joyful faces",
+        "Women with jasmine flowers in their hair",
+        "Men with traditional vibhuti and religious marks",
+        "Brass kuthu vilakku lamps and flower decorations"
+      ]
+    },
+    "Composition": {
+      "perspective": "Wide-angle cinematic street-level photography",
+      "framing": "The magnificent Mayuranathar Temple gopuram dominating the background, with devotees filling the foreground",
+      "depth": "Layered composition showing temple entrance, colourful crowds, flower decorations and early morning mist",
+      "visual_hierarchy": "Temple gopuram as the central architectural focal point, with celebrating devotees creating a vibrant foreground",
+      "camera_angle": "Slightly low-angle perspective to capture the grandeur of the temple tower",
+      "aspect_ratio": "16:9"
+    },
+    "Action": {
+      "primary_action": "Hundreds of devotees gathering to celebrate the sacred Margazhi season during the early morning hours",
+      "secondary_actions": [
+        "Women drawing beautiful colourful kolam patterns outside their homes and near the temple entrance",
+        "Devotees singing traditional Thiruppavai and Thiruvempavai hymns",
+        "Priests performing morning pooja with glowing brass lamps",
+        "Musicians playing traditional nadaswaram and thavil",
+        "Children joyfully participating in devotional celebrations",
+        "Devotees offering fresh jasmine, lotus and marigold flowers"
+      ],
+      "atmosphere": "A deeply spiritual, joyful and community-oriented celebration filled with devotion and Tamil cultural traditions"
+    },
+    "Location": {
+      "temple": "Mayuranathar Temple",
+      "city": "Mayiladuthurai",
+      "state": "Tamil Nadu",
+      "country": "India",
+      "time": "First light of dawn during the Tamil month of Margazhi (December-January)",
+      "environment": [
+        "Historic Dravidian-style temple architecture",
+        "Magnificent sculpted temple gopuram",
+        "Traditional temple entrance decorated with flower garlands",
+        "Ancient stone pathways",
+        "Traditional Tamil streets surrounding the temple",
+        "Soft morning mist and peaceful early morning atmosphere"
+      ],
+      "cultural_context": "Authentic Tamil Shaivite devotional traditions and Margazhi celebrations"
+    },
+    "Aesthetic": {
+      "visual_style": "Ultra-realistic cinematic documentary photography",
+      "lighting": "Soft golden first-light sunrise illuminating the temple gopuram and devotees",
+      "colour_palette": [
+        "Warm golden sunrise",
+        "Deep traditional red",
+        "Saffron orange",
+        "Vibrant silk saree colours",
+        "Natural stone brown",
+        "Fresh jasmine white"
+      ],
+      "mood": "Devotional, peaceful, culturally rich, festive and spiritually uplifting",
+      "atmospheric_effects": [
+        "Gentle morning mist",
+        "Natural incense smoke",
+        "Glowing oil lamps",
+        "Soft sunlight rays",
+        "Subtle atmospheric depth"
+      ],
+      "image_quality": "8K ultra-high definition, realistic skin textures, intricate temple architecture, detailed traditional clothing, natural human expressions",
+      "photography": "Professional Indian cultural documentary photography with cinematic colour grading"
+    }
+  },
+  "Negative_Prompt": [
+    "Modern western clothing",
+    "Artificial-looking people",
+    "Cartoon or illustration style",
+    "Distorted human faces",
+    "Extra fingers or limbs",
+    "Unrealistic temple architecture",
+    "Incorrect South Indian cultural elements",
+    "Overexposed sunrise",
+    "Excessive artificial lighting",
+    "Blurry background",
+    "Watermarks",
+    "Text overlays"
+  ],
+  "Output": {
+    "aspect_ratio": "16:9",
+    "resolution": "8K",
+    "rendering": "Photorealistic cinematic image",
+    "camera_quality": "Professional full-frame DSLR photography",
+    "focus": "Sharp temple architecture and naturally expressive devotees"
+  }
+}
